@@ -111,6 +111,21 @@ details > details > ul {
   </ul>
 </details>
 -->
+
+<details>
+  <summary>Talks</summary>
+  <ul>
+    <li>
+      UBC Comp-Can Colloquium 
+      <a href="/files/talks/skillpremium_ubc.html" class="btn--faicon">
+        <i class="fa fa-arrow-up-right-from-square"></i>
+      </a>
+    </li>
+  </ul>
+</details>
+
+
+
 <details>
   <summary>R Tutorials</summary>
   <ul>
